@@ -266,12 +266,13 @@ price discrimination: the 170HX is artificially trimmed to target a specific mar
 
 Still, it isn't always just segmentation. Many of the non-defective but disabled
 units have worse performance characteristics, or even quirks that make them
-unusable, while others work fine. The former most likely failed NVIDIA's targets for
+unusable, while others work fine. The former may have failed NVIDIA's targets for
 parametric yield, while the latter were just disabled for segmentation (after all,
-NVIDIA can't sell 128 SKUs of GA100 varying from 1–128 SMs!). On the flipside,
+NVIDIA can't sell 128 SKUs of GA100 varying from 1–128 SMs!). Additionally, Nvidia 
+enforces proper A100s to have a specific TPC and GPC topology. On the flipside,
 there's a slim possibility that some "defective" units end up working in your
 tests — those likely missed NVIDIA's bar for functional yield, even if they happen
-to pass your specific workloads.
+to pass your specific workloads. 
 
 This is all conjecture and best guesses, though. Take it with oceans of salt and
 do not consider this advice.
@@ -286,4 +287,6 @@ are choosing to modify your own hardware.
 
 If this project helped you, you may donate through here if you'd like:
 
-<a href="https://buymeacoffee.com/dalzy"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="220"></a>
+<a href="https://ko-fi.com/dalzy" target="_blank"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Support me on Ko-fi" height="60"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://buymeacoffee.com/dalzy"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="60"></a>
