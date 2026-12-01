@@ -286,4 +286,8 @@ are choosing to modify your own hardware.
 
 If this project helped you, you may donate through here if you'd like:
 
-<a href="https://buymeacoffee.com/dalzy"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="220"></a>
+<a href="https://buymeacoffee.com/dalzy"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="60"></a>
+
+<a href="https://ko-fi.com/dalzy" target="_blank">
+  <img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Support me on Ko-fi" height="60">
+</a>
